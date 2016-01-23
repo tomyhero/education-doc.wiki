@@ -2,6 +2,6 @@ Education
 
 # 10級
 
-* [じゅんび](/education-doc/wiki/じゅんび)
+* [じゅんび](/tomyhero/education-doc/wiki/じゅんび)
 
 
