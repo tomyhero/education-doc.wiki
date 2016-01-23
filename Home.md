@@ -2,6 +2,6 @@ Education
 
 # 10級
 
-* [じゅんび](/じゅんび)
+* [じゅんび](/education-doc/wiki/じゅんび)
 
 
