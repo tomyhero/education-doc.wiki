@@ -15,4 +15,5 @@
 * [じゅんび](/tomyhero/education-doc/wiki/じゅんび)
 * [第一回](/tomyhero/education-doc/wiki/10級-第一回)
 * [第二回](/tomyhero/education-doc/wiki/10級-第二回)
+* [第三回](/tomyhero/education-doc/wiki/10級-第三回)
 
